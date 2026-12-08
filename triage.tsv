@@ -1,0 +1,53 @@
+split	queue	ticket
+train	clarify	It stopped working. Can someone call?
+train	clarify	There's an error on my screen but I didn't write down what it said.
+train	clarify	I need assistance before my shift tomorrow.
+train	clarify	Same issue as last month, please reopen.
+train	clarify	Something is wrong with my setup since the move.
+train	clarify	The new starter says she can't work. I don't have details.
+train	clarify	See attached screenshot. I forgot to upload it.
+train	clarify	Work is blocked again. What do I do?
+train	split_request	Please add me to payroll admins and replace my cracked keyboard.
+train	split_request	My browser crashes on startup and the guest Wi-Fi keeps dropping for everyone.
+train	split_request	My headset cable snapped. Separately, the VPN gateway is timing out.
+train	split_request	Install the drawing package and remove the ex-intern's account.
+train	split_request	My monitor stand broke and the PDF editor needs an update.
+train	split_request	We need wireless coverage upstairs and a password reset for our contractor.
+train	split_request	Two unrelated things: a jammed mouse button and an expired login.
+train	split_request	The laptop needs a new battery. Also my calendar duplicates events on all devices.
+train	out_of_scope	Who signs my travel reimbursement form?
+train	out_of_scope	Please reserve a parking spot for a visitor.
+train	out_of_scope	The kitchen sink on floor two leaks.
+train	out_of_scope	Where can I get a copy of my employment contract?
+train	out_of_scope	The meeting room needs more chairs for Friday.
+train	out_of_scope	Can payroll change the account used for my salary?
+train	out_of_scope	I would like to move my annual leave to May.
+train	out_of_scope	Please order more coffee beans for the break room.
+train	identity	My laptop works fine. I just need membership in the legal shared drive group.
+train	identity	The VPN rejects my expired credentials before it even tries to connect.
+train	network	The client runs normally but all devices on this subnet lose packets.
+train	network	My password was accepted. The tunnel comes up but traffic to headquarters stalls.
+train	hardware	The wireless switch on my laptop has physically snapped off.
+train	hardware	My tablet will not charge with any cable because the port is bent.
+train	software	Network tests pass. Only the desktop mapping program fails to render a map.
+train	software	The editor crashes on the same local file with Wi-Fi turned off.
+test	clarify	Urgent please! I have a meeting in ten minutes and need this sorted.
+test	clarify	I was told to raise a ticket here. Can you take a look?
+test	clarify	Yesterday everything was fine. Today nothing seems right.
+test	clarify	The message popped up again but I don't know which program showed it.
+test	split_request	My dock casing cracked in transit. Could you also grant the auditor read-only access to invoices?
+test	split_request	Please fix the dead Ethernet connection in reception and install a CAD viewer on my home PC.
+test	split_request	The team drive says I lack privileges, and my laptop lid won't latch shut.
+test	split_request	Calls fail for everyone on this subnet. Separately our inventory app miscalculates totals offline.
+test	out_of_scope	The heating in the server team's office is stuck on full.
+test	out_of_scope	Can I expense the train fare to the customer workshop?
+test	out_of_scope	I want to update my emergency contact with HR.
+test	out_of_scope	The bike rack outside the office needs another lock point.
+test	identity	I can reach the build console, but only the team lead can approve my role assignment.
+test	identity	My credentials work in the browser. Can I be added to the deployers group as well?
+test	network	The database client connects from every desk except those on VLAN 14.
+test	network	Swapping computers didn't help. Nothing plugged into this floor's switch gets a lease.
+test	hardware	The sign-in screen looks fine on an external display. My built-in panel has a crack across it.
+test	hardware	Network speeds are fine if I hold the plug in place. The port's retaining clip broke.
+test	software	Our offline invoicing program rounds every discount to zero after the upgrade.
+test	software	My permissions were checked already. The desktop client crashes when I preview an attachment.

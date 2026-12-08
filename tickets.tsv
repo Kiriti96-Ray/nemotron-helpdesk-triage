@@ -1,0 +1,37 @@
+split	queue	ticket
+train	identity	My password expired and the reset link says it has already been used.
+train	identity	I replaced my phone and need to enroll my authenticator again.
+train	identity	Please give our new hire access to the finance dashboard.
+train	identity	Our contractor still has administrator privileges after changing teams.
+train	identity	The single sign-on page says my account is locked.
+train	identity	I can open the wiki but cannot edit pages for my department.
+train	network	The office wireless drops every time I enter the east meeting room.
+train	network	My VPN tunnel disconnects every five minutes.
+train	network	Ethernet shows connected but no websites load.
+train	network	The internal host resolves by IP address only.
+train	network	Everyone on the third floor lost internet after lunch.
+train	network	Video calls freeze on guest Wi-Fi but work through my hotspot.
+train	hardware	My laptop battery is bulging and the case no longer closes.
+train	hardware	The left hinge snapped while opening my notebook.
+train	hardware	My external monitor flickers with several different cables.
+train	hardware	The trackpad button is physically stuck down.
+train	hardware	The keyboard lost two keycaps during travel.
+train	hardware	The charger cable is frayed at the connector.
+train	software	The spreadsheet application crashes when opening any workbook.
+train	software	Please install the approved diagram editor on my workstation.
+train	software	After the update my PDF reader displays blank documents.
+train	software	The calendar app closes immediately on launch.
+train	software	My browser extension disappeared after the latest upgrade.
+train	software	Our reporting tool exports dates in the wrong format.
+test	identity	I signed in successfully but the sales folder says permission denied.
+test	identity	My old handset receives the login approvals. I traded it in yesterday.
+test	identity	Can you deactivate the account of a vendor whose contract ended?
+test	network	Pages load at home. At my desk even the company homepage times out for the whole team.
+test	network	When connected remotely I cannot reach any internal hosts, though public sites load.
+test	network	The network jack in conference room B stopped assigning addresses.
+test	hardware	My laptop screen has a spreading black patch after a fall.
+test	hardware	The docking station power socket came loose from its housing.
+test	hardware	One fan started grinding and the computer shuts down under load.
+test	software	The presentation editor hangs whenever I insert a chart, even offline.
+test	software	Can someone deploy the supported Python IDE to my machine?
+test	software	The mail client keeps duplicating messages after yesterday's patch.

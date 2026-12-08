@@ -1,0 +1,136 @@
+{
+  "base": {
+    "correct": 8,
+    "count": 12,
+    "accuracy": 0.6666666666666666,
+    "tickets": [
+      {
+        "expected": "identity",
+        "predicted": "software",
+        "ticket": "I signed in successfully but the sales folder says permission denied."
+      },
+      {
+        "expected": "identity",
+        "predicted": "identity",
+        "ticket": "My old handset receives the login approvals. I traded it in yesterday."
+      },
+      {
+        "expected": "identity",
+        "predicted": "software",
+        "ticket": "Can you deactivate the account of a vendor whose contract ended?"
+      },
+      {
+        "expected": "network",
+        "predicted": "software",
+        "ticket": "Pages load at home. At my desk even the company homepage times out for the whole team."
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "When connected remotely I cannot reach any internal hosts, though public sites load."
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "The network jack in conference room B stopped assigning addresses."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "software",
+        "ticket": "My laptop screen has a spreading black patch after a fall."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "The docking station power socket came loose from its housing."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "One fan started grinding and the computer shuts down under load."
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "The presentation editor hangs whenever I insert a chart, even offline."
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "Can someone deploy the supported Python IDE to my machine?"
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "The mail client keeps duplicating messages after yesterday's patch."
+      }
+    ]
+  },
+  "adapter": {
+    "correct": 12,
+    "count": 12,
+    "accuracy": 1.0,
+    "tickets": [
+      {
+        "expected": "identity",
+        "predicted": "identity",
+        "ticket": "I signed in successfully but the sales folder says permission denied."
+      },
+      {
+        "expected": "identity",
+        "predicted": "identity",
+        "ticket": "My old handset receives the login approvals. I traded it in yesterday."
+      },
+      {
+        "expected": "identity",
+        "predicted": "identity",
+        "ticket": "Can you deactivate the account of a vendor whose contract ended?"
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "Pages load at home. At my desk even the company homepage times out for the whole team."
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "When connected remotely I cannot reach any internal hosts, though public sites load."
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "The network jack in conference room B stopped assigning addresses."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "My laptop screen has a spreading black patch after a fall."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "The docking station power socket came loose from its housing."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "One fan started grinding and the computer shuts down under load."
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "The presentation editor hangs whenever I insert a chart, even offline."
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "Can someone deploy the supported Python IDE to my machine?"
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "The mail client keeps duplicating messages after yesterday's patch."
+      }
+    ]
+  }
+}

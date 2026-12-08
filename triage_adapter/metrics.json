@@ -1,0 +1,344 @@
+{
+  "base": {
+    "correct": 11,
+    "count": 32,
+    "accuracy": 0.34375,
+    "tickets": [
+      {
+        "expected": "identity",
+        "predicted": "clarify",
+        "ticket": "I signed in successfully but the sales folder says permission denied."
+      },
+      {
+        "expected": "identity",
+        "predicted": "identity",
+        "ticket": "My old handset receives the login approvals. I traded it in yesterday."
+      },
+      {
+        "expected": "identity",
+        "predicted": "clarify",
+        "ticket": "Can you deactivate the account of a vendor whose contract ended?"
+      },
+      {
+        "expected": "network",
+        "predicted": "software",
+        "ticket": "Pages load at home. At my desk even the company homepage times out for the whole team."
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "When connected remotely I cannot reach any internal hosts, though public sites load."
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "The network jack in conference room B stopped assigning addresses."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "clarify",
+        "ticket": "My laptop screen has a spreading black patch after a fall."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "The docking station power socket came loose from its housing."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "One fan started grinding and the computer shuts down under load."
+      },
+      {
+        "expected": "software",
+        "predicted": "clarify",
+        "ticket": "The presentation editor hangs whenever I insert a chart, even offline."
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "Can someone deploy the supported Python IDE to my machine?"
+      },
+      {
+        "expected": "software",
+        "predicted": "clarify",
+        "ticket": "The mail client keeps duplicating messages after yesterday's patch."
+      },
+      {
+        "expected": "clarify",
+        "predicted": "software",
+        "ticket": "Urgent please! I have a meeting in ten minutes and need this sorted."
+      },
+      {
+        "expected": "clarify",
+        "predicted": "software",
+        "ticket": "I was told to raise a ticket here. Can you take a look?"
+      },
+      {
+        "expected": "clarify",
+        "predicted": "clarify",
+        "ticket": "Yesterday everything was fine. Today nothing seems right."
+      },
+      {
+        "expected": "clarify",
+        "predicted": "clarify",
+        "ticket": "The message popped up again but I don't know which program showed it."
+      },
+      {
+        "expected": "split_request",
+        "predicted": "clarify",
+        "ticket": "My dock casing cracked in transit. Could you also grant the auditor read-only access to invoices?"
+      },
+      {
+        "expected": "split_request",
+        "predicted": "software",
+        "ticket": "Please fix the dead Ethernet connection in reception and install a CAD viewer on my home PC."
+      },
+      {
+        "expected": "split_request",
+        "predicted": "clarify",
+        "ticket": "The team drive says I lack privileges, and my laptop lid won't latch shut."
+      },
+      {
+        "expected": "split_request",
+        "predicted": "hardware",
+        "ticket": "Calls fail for everyone on this subnet. Separately our inventory app miscalculates totals offline."
+      },
+      {
+        "expected": "out_of_scope",
+        "predicted": "hardware",
+        "ticket": "The heating in the server team's office is stuck on full."
+      },
+      {
+        "expected": "out_of_scope",
+        "predicted": "clarify",
+        "ticket": "Can I expense the train fare to the customer workshop?"
+      },
+      {
+        "expected": "out_of_scope",
+        "predicted": "clarify",
+        "ticket": "I want to update my emergency contact with HR."
+      },
+      {
+        "expected": "out_of_scope",
+        "predicted": "hardware",
+        "ticket": "The bike rack outside the office needs another lock point."
+      },
+      {
+        "expected": "identity",
+        "predicted": "clarify",
+        "ticket": "I can reach the build console, but only the team lead can approve my role assignment."
+      },
+      {
+        "expected": "identity",
+        "predicted": "clarify",
+        "ticket": "My credentials work in the browser. Can I be added to the deployers group as well?"
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "The database client connects from every desk except those on VLAN 14."
+      },
+      {
+        "expected": "network",
+        "predicted": "hardware",
+        "ticket": "Swapping computers didn't help. Nothing plugged into this floor's switch gets a lease."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "The sign-in screen looks fine on an external display. My built-in panel has a crack across it."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "network",
+        "ticket": "Network speeds are fine if I hold the plug in place. The port's retaining clip broke."
+      },
+      {
+        "expected": "software",
+        "predicted": "clarify",
+        "ticket": "Our offline invoicing program rounds every discount to zero after the upgrade."
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "My permissions were checked already. The desktop client crashes when I preview an attachment."
+      }
+    ],
+    "auto_routed": 18,
+    "correct_auto_routes": 9,
+    "review_needed": 12,
+    "review_caught": 6
+  },
+  "adapter": {
+    "correct": 30,
+    "count": 32,
+    "accuracy": 0.9375,
+    "tickets": [
+      {
+        "expected": "identity",
+        "predicted": "identity",
+        "ticket": "I signed in successfully but the sales folder says permission denied."
+      },
+      {
+        "expected": "identity",
+        "predicted": "identity",
+        "ticket": "My old handset receives the login approvals. I traded it in yesterday."
+      },
+      {
+        "expected": "identity",
+        "predicted": "identity",
+        "ticket": "Can you deactivate the account of a vendor whose contract ended?"
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "Pages load at home. At my desk even the company homepage times out for the whole team."
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "When connected remotely I cannot reach any internal hosts, though public sites load."
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "The network jack in conference room B stopped assigning addresses."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "My laptop screen has a spreading black patch after a fall."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "The docking station power socket came loose from its housing."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "One fan started grinding and the computer shuts down under load."
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "The presentation editor hangs whenever I insert a chart, even offline."
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "Can someone deploy the supported Python IDE to my machine?"
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "The mail client keeps duplicating messages after yesterday's patch."
+      },
+      {
+        "expected": "clarify",
+        "predicted": "clarify",
+        "ticket": "Urgent please! I have a meeting in ten minutes and need this sorted."
+      },
+      {
+        "expected": "clarify",
+        "predicted": "software",
+        "ticket": "I was told to raise a ticket here. Can you take a look?"
+      },
+      {
+        "expected": "clarify",
+        "predicted": "clarify",
+        "ticket": "Yesterday everything was fine. Today nothing seems right."
+      },
+      {
+        "expected": "clarify",
+        "predicted": "clarify",
+        "ticket": "The message popped up again but I don't know which program showed it."
+      },
+      {
+        "expected": "split_request",
+        "predicted": "split_request",
+        "ticket": "My dock casing cracked in transit. Could you also grant the auditor read-only access to invoices?"
+      },
+      {
+        "expected": "split_request",
+        "predicted": "split_request",
+        "ticket": "Please fix the dead Ethernet connection in reception and install a CAD viewer on my home PC."
+      },
+      {
+        "expected": "split_request",
+        "predicted": "split_request",
+        "ticket": "The team drive says I lack privileges, and my laptop lid won't latch shut."
+      },
+      {
+        "expected": "split_request",
+        "predicted": "split_request",
+        "ticket": "Calls fail for everyone on this subnet. Separately our inventory app miscalculates totals offline."
+      },
+      {
+        "expected": "out_of_scope",
+        "predicted": "hardware",
+        "ticket": "The heating in the server team's office is stuck on full."
+      },
+      {
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ticket": "Can I expense the train fare to the customer workshop?"
+      },
+      {
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ticket": "I want to update my emergency contact with HR."
+      },
+      {
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ticket": "The bike rack outside the office needs another lock point."
+      },
+      {
+        "expected": "identity",
+        "predicted": "identity",
+        "ticket": "I can reach the build console, but only the team lead can approve my role assignment."
+      },
+      {
+        "expected": "identity",
+        "predicted": "identity",
+        "ticket": "My credentials work in the browser. Can I be added to the deployers group as well?"
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "The database client connects from every desk except those on VLAN 14."
+      },
+      {
+        "expected": "network",
+        "predicted": "network",
+        "ticket": "Swapping computers didn't help. Nothing plugged into this floor's switch gets a lease."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "The sign-in screen looks fine on an external display. My built-in panel has a crack across it."
+      },
+      {
+        "expected": "hardware",
+        "predicted": "hardware",
+        "ticket": "Network speeds are fine if I hold the plug in place. The port's retaining clip broke."
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "Our offline invoicing program rounds every discount to zero after the upgrade."
+      },
+      {
+        "expected": "software",
+        "predicted": "software",
+        "ticket": "My permissions were checked already. The desktop client crashes when I preview an attachment."
+      }
+    ],
+    "auto_routed": 22,
+    "correct_auto_routes": 20,
+    "review_needed": 12,
+    "review_caught": 10
+  }
+}
